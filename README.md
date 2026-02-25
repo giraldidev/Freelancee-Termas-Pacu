@@ -51,7 +51,8 @@ A proposta foi simular um sistema real utilizado por empresas para controle inte
 📷 Demonstração
 
 
-<img width="1365" height="636" alt="Foto readme" src="https://github.com/user-attachments/assets/fcbbd57c-fd41-47ed-b750-d274c78b4b8f" />
+<img width="1600" height="750" alt="image" src="https://github.com/user-attachments/assets/8641dd09-a13c-4325-8ca7-36366ef615be" />
+
 
 <img width="1364" height="634" alt="nova credencial" src="https://github.com/user-attachments/assets/6d4980da-f06c-4c9b-b18b-233c6c88bcb4" />
 
@@ -86,3 +87,4 @@ Todos os dados presentes são apenas para fins demonstrativos.
 Vinicius Girali / @giraldi.dev
 Estudante de Análise e Desenvolvimento de Sistemas pela Unisagrado - Bauru.
 Interesse em desenvolvimento web, sistemas administrativos e soluções práticas para empresas.
+
