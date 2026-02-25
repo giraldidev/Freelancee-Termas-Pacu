@@ -1,0 +1,146 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    background: #008afc;
+    color: rgb(8, 8, 8);
+}
+
+.sidebar {
+    width: 250px;
+    background: #f838a2;
+    padding: 10px;
+    height:auto;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+    
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #fffb02;
+    border: none;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.senha-container {
+    position: relative;
+    width: 100%;
+    margin: 8px 0;
+}
+
+.senha-container input {
+    width: 100%;
+    padding: 10px;
+    padding-right: 45px; /* espaço para o olho */
+    border-radius: 6px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #ffffff;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #334155;
+}
+
+button.cancelar {
+    background: #ff0000;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #0161fa;
+    padding: 20px;
+    width: 400px;
+    border-radius: 8px;
+}
+
+.modal-content senha {
+    
+    border-radius: 10px;
+}
+
+
+input:focus, textarea:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #2563eb;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+    box-sizing: border-box;
+
+    background: white;
+    color: rgb(145, 132, 132);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.logo-flutuante {
+    position: fixed;
+    bottom: 5px;     /* quase grudado embaixo */
+    left: 10px;      /* grudado na direita */
+    width: 80px;     /* bem menor */
+    height: auto;    /* mantém proporção */
+    opacity: 2;
+    z-index: 999;
+}
