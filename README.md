@@ -85,6 +85,8 @@ Todos os dados presentes são apenas para fins demonstrativos.
 👨‍💻 Desenvolvedor
 
 Vinicius Girali / @giraldi.dev
+
 Estudante de Análise e Desenvolvimento de Sistemas pela Unisagrado - Bauru.
 Interesse em desenvolvimento web, sistemas administrativos e soluções práticas para empresas.
+
 
