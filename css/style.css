@@ -137,10 +137,17 @@ select {
 
 .logo-flutuante {
     position: fixed;
+<<<<<<< HEAD
     bottom: 5px;     
     left: 10px;      
     width: 80px;   
     height: auto;    
+=======
+    bottom: 5px;     /* quase grudado embaixo */
+    left: 10px;      /* grudado na direita */
+    width: 80px;     /* bem menor */
+    height: auto;    /* mantém proporção */
+>>>>>>> 2476e5186196fbf8facfe6cfbec9eded6c0b4ab2
     opacity: 2;
     z-index: 999;
 }
